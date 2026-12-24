@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://goldensweets.pages.dev/sitemap.xml
